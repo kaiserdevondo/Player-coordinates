@@ -1567,7 +1567,7 @@ styleButton(htmlNoBtn, BG_CONTROL, BG_CONTROL_HOVER)
 local advPanel = new("Frame", {
 	Name = "AdvancedPanel",
 	Position = UDim2.new(0, 14, 0, PANEL_Y),
-	Size = UDim2.new(1, -28, 0, 76),
+	Size = UDim2.new(1, -28, 0, 108),
 	BackgroundColor3 = BG_PANEL,
 	BorderSizePixel = 0,
 	ClipsDescendants = true,
@@ -1692,13 +1692,38 @@ local cancelBtn = new("TextButton", {
 corner(cancelBtn, 8)
 styleButton(cancelBtn, BG_CONTROL, BG_CONTROL_HOVER)
 
+-- Nút Tắt script: đóng thông báo, không chạy phiên bản nào
+local OFF_COLOR = Color3.fromRGB(62, 28, 40)
+local OFF_COLOR_HOVER = Color3.fromRGB(104, 38, 56)
+local offBtn = new("TextButton", {
+	Name = "OffButton",
+	Position = UDim2.new(0, 8, 0, 74),
+	Size = UDim2.new(1, -16, 0, 26),
+	BackgroundColor3 = OFF_COLOR,
+	BorderSizePixel = 0,
+	Text = "Tắt script",
+	TextColor3 = Color3.fromRGB(255, 190, 200),
+	TextSize = 11,
+	Font = Enum.Font.GothamBold,
+	Parent = advPanel,
+})
+corner(offBtn, 8)
+new("UIStroke", {
+	Color = COLOR_ERR,
+	Transparency = 0.7,
+	Thickness = 1,
+	ApplyStrokeMode = Enum.ApplyStrokeMode.Border,
+	Parent = offBtn,
+})
+styleButton(offBtn, OFF_COLOR, OFF_COLOR_HOVER)
+
 -- ================= LOGIC ĐIỀU KHIỂN =================
 local availableVersions = {}
 local selectedVersion = nil
 local timerConn = nil
 
 local function advPanelHeight()
-	return 8 + 28 + 6 + (isDropdownOpen and (LIST_H + 8) or 0) + 26 + 8
+	return 8 + 28 + 6 + (isDropdownOpen and (LIST_H + 8) or 0) + 26 + 6 + 26 + 8
 end
 
 local function updateCardHeight()
@@ -1717,6 +1742,7 @@ local function applyAdvLayout()
 	local btnY = 42 + (isDropdownOpen and (LIST_H + 8) or 0)
 	tween(okHolder, 0.3, { Position = UDim2.new(0, 8, 0, btnY) }, Enum.EasingStyle.Quart)
 	tween(cancelBtn, 0.3, { Position = UDim2.new(0.5, 4, 0, btnY) }, Enum.EasingStyle.Quart)
+	tween(offBtn, 0.3, { Position = UDim2.new(0, 8, 0, btnY + 32) }, Enum.EasingStyle.Quart)
 	tween(dropdownArrow, 0.25, { Rotation = isDropdownOpen and 180 or 0 })
 	updateCardHeight()
 end
@@ -1889,6 +1915,14 @@ end)
 
 cancelBtn.MouseButton1Click:Connect(function()
 	toggleAdvanced(false)
+end)
+
+offBtn.MouseButton1Click:Connect(function()
+	if isRunningScript then
+		return
+	end
+	setStatus("Đã tắt script.", "info")
+	closeNotificationWithTween()
 end)
 
 -- Bộ đếm 3s + hiệu ứng nền chạy mỗi khung hình
