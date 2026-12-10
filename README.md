@@ -9,8 +9,13 @@
 *Xem tọa độ `X, Y, Z` theo thời gian thực — bấm **Copy** là xong.*
 
 ![Lua](https://img.shields.io/badge/Lua-Roblox-5A44D8?style=for-the-badge&logo=lua&logoColor=white)
-![Made by](https://img.shields.io/badge/Made%20by-kaiserdevondo-8E75FF?style=for-the-badge)
+![](https://img.shields.io/badge/VERSION-v2.0.0-blue?style=for-the-badge)
+[](https://img.shields.io/badge/LUA-2C2D72?style=for-the-badge)
+![](https://img.shields.io/badge/LICENSE-MIT-green?style=for-the-badge)
+![](https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge)
+![](https://img.shields.io/badge/MAINTAINED-YES-success?style=for-the-badge)
 
+![Made by](https://img.shields.io/badge/Made%20by-kaiserdevondo-8E75FF?style=for-the-badge)
 </div>
 
 
