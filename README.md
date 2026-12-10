@@ -30,7 +30,7 @@ Script này được tạo với mục đích làm công cụ hỗ trợ xây d�
 
 > [!NOTE]
 > ## Loadtring script ở đâu? Tính năng mới, cách sử dụng ở đâu?...
-> Chi tiết loadstring script, các tính năng, cách sử dụng,... sẽ được ghi trong Releases.
+> Chi tiết loadstring script, các tính năng, cách sử dụng,... sẽ được ghi trong **[Releases](https://github.com/kaiserdevondo/Player-coordinates/releases)**.
 
 Giúp tác giả tìm lỗi ở script: **[Issues](https://github.com/kaiserdevondo/Player-coordinates/issues)**, đó là những đóng góp lớn giúp script phát triển hơn!
 ## 👤 Tác giả
