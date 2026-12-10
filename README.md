@@ -26,12 +26,13 @@
 
 ## 🤖 Về dự án
 
-Script này được tạo với mục đích làm công cụ hỗ trợ xây dựng script cho dự án **[Slap-Tower-Script](https://github.com/kaiserdevondo/Slap-Tower-Script)** — giúp lấy nhanh tọa độ trong game để dùng cho teleport, đặt vị trí,... Vì nó hay, dùng ngon, ổn nên mình up lên Github với **[License MIT](https://github.com/kaiserdevondo/Player-coordinates/blob/main/LICENSE)** cho tất cả mọi người sử dụng.
+Script này được tạo với mục đích làm công cụ hỗ trợ xây dựng script cho dự án **[Slap-Tower-Script](https://github.com/kaiserdevondo/Slap-Tower-Script)** - giúp lấy nhanh tọa độ trong game để dùng cho teleport, đặt vị trí,... Vì nó hay, dùng ngon, ổn nên mình up lên Github với **[License MIT](https://github.com/kaiserdevondo/Player-coordinates/blob/main/LICENSE)** cho tất cả mọi người sử dụng.
 
 > [!NOTE]
 > ## Loadtring script ở đâu? Tính năng mới, cách sử dụng ở đâu?...
 > Chi tiết loadstring script, các tính năng, cách sử dụng,... sẽ được ghi trong Releases.
 
+Giúp tác giả tìm lỗi ở script: **[Issues](https://github.com/kaiserdevondo/Player-coordinates/issues)**, đó là những đóng góp lớn giúp script phát triển hơn!
 ## 👤 Tác giả
 
 - GitHub: [@kaiserdevondo](https://github.com/kaiserdevondo)
