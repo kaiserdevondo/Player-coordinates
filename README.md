@@ -23,9 +23,9 @@
 ---
 
 > [!CAUTION]
-> ## ⚠️ Lưu ý
+> ## ⚠️ CẢNH BÁO
 > - Script chỉ dùng cho mục đích học tập và nghiên cứu.
-> - Việc sử dụng script/executor trong Roblox có thể vi phạm điều khoản của Roblox. Hãy cân nhắc và **tự chịu trách nhiệm** khi sử dụng.
+> - Việc sử dụng script/executor trong Roblox có thể vi phạm **[điều khoản của Roblox](https://en.help.roblox.com/hc/vi/articles/115004647846-%C4%90i%E1%BB%81u-kho%E1%BA%A3n-S%E1%BB%AD-d%E1%BB%A5ng-c%E1%BB%A7a-Roblox)**. Hãy cân nhắc và **tự chịu trách nhiệm** khi sử dụng.
 
 
 ## 🤖 Về dự án
@@ -66,4 +66,4 @@ Giúp tác giả tìm lỗi ở script: **[Issues](https://github.com/kaiserdevo
 
 - GitHub: [@kaiserdevondo](https://github.com/kaiserdevondo)
 > [!TIP]
-> Vô Github của mình để xem các dự án khác nha! Trong đó có **[Slap-Tower-Script](https://github.com/kaiserdevondo/Slap-Tower-Script)** đấy!
+> Vô Github của mình để xem các dự án khác nha! Trong đó có **[Slap-Tower-Script](https://github.com/kaiserdevondo/Slap-Tower-Script)** đấy! Ủng hộ mình 1 Star nha! Làm ơn đó T_T
