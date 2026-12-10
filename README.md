@@ -28,13 +28,35 @@
 > - Việc sử dụng script/executor trong Roblox có thể vi phạm điều khoản của Roblox. Hãy cân nhắc và **tự chịu trách nhiệm** khi sử dụng.
 
 
-
 ## 🤖 Về dự án
 
 Script này được tạo với mục đích làm công cụ hỗ trợ xây dựng script cho dự án **[Slap-Tower-Script](https://github.com/kaiserdevondo/Slap-Tower-Script)** - giúp lấy nhanh tọa độ trong game để dùng cho teleport, đặt vị trí,... Vì nó hay, dùng ngon, ổn nên mình up lên Github với **[License MIT](https://github.com/kaiserdevondo/Player-coordinates/blob/main/LICENSE)** cho tất cả mọi người sử dụng.
 
+## 🚀 Cách sử dụng
+ 
+Chỉ cần **một** loadstring duy nhất, dán vào executor của bạn và chạy:
+ 
+```
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kaiserdevondo/Player-coordinates/main/PlayerCoordinates-Loader.lua"))()
+```
+ 
+> [!TIP]
+> ### 🔗 Vì sao nên dùng Loader?
+>
+> Đây là **Loader trung gian** giữa bạn và các phiên bản của script. Loadstring của từng phiên bản luôn trỏ cứng tới một file, nên khi repo ra bản mới, ai còn dùng link cũ vẫn chạy bản cũ và phải tự đi tìm link mới.
+>
+> Loader thì khác: link không bao giờ đổi. Mỗi lần chạy, nó tự quét repo, tìm phiên bản cao nhất rồi chạy giúp bạn. Dán một lần, lần sau luôn là bản mới nhất.
+ 
+|                    | Loadstring từng phiên bản          | Loader                                  |
+| ------------------ | ---------------------------------- | --------------------------------------- |
+| Link               | Đổi theo mỗi phiên bản             | Cố định, không bao giờ đổi              |
+| Khi có bản mới     | Phải tự tìm và thay link           | Tự động chạy bản mới nhất               |
+| Muốn dùng bản cũ   | Dán đúng link của bản đó           | Bấm **Nâng cao** và chọn trong danh sách |
+
+Chi tiết thông tin về Loader: **[PlayerCoordinates-LoaderInfo](https://github.com/kaiserdevondo/Player-coordinates/blob/main/PlayerCoordinates-LoaderInfo.md)**
+
 > [!NOTE]
-> ## Loadtring script ở đâu? Tính năng mới, cách sử dụng ở đâu?...
+> ## Loadstring script riêng 1 phiên bản ở đâu? Tính năng mới, cách sử dụng ở đâu?...
 > Chi tiết loadstring script, các tính năng, cách sử dụng,... sẽ được ghi trong **[Releases](https://github.com/kaiserdevondo/Player-coordinates/releases)**.
 
 Giúp tác giả tìm lỗi ở script: **[Issues](https://github.com/kaiserdevondo/Player-coordinates/issues)**, đó là những đóng góp lớn giúp script phát triển hơn!
