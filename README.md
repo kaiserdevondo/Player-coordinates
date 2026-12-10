@@ -30,7 +30,9 @@
 
 ## 🤖 Về dự án
 
-Script này được tạo với mục đích làm công cụ hỗ trợ xây dựng script cho dự án **[Slap-Tower-Script](https://github.com/kaiserdevondo/Slap-Tower-Script)** - giúp lấy nhanh tọa độ trong game để dùng cho teleport, đặt vị trí,... Vì nó hay, dùng ngon, ổn nên mình up lên Github với **[License MIT](https://github.com/kaiserdevondo/Player-coordinates/blob/main/LICENSE)** cho tất cả mọi người sử dụng.
+- Script này được tạo với mục đích làm công cụ hỗ trợ xây dựng script cho dự án **[Slap-Tower-Script](https://github.com/kaiserdevondo/Slap-Tower-Script)** - giúp lấy nhanh tọa độ trong game để dùng cho teleport, đặt vị trí,... Vì nó hay, dùng ngon, ổn nên mình up lên Github với **[License MIT](https://github.com/kaiserdevondo/Player-coordinates/blob/main/LICENSE)** cho tất cả mọi người sử dụng.
+- Các phiên bản cũ sau khi mình update sẽ không biến mất, mà nõ vẫn được lưu trữ trong Repo.
+
 
 ## 🚀 Cách sử dụng
  
