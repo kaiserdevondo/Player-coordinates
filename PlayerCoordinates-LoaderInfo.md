@@ -12,7 +12,7 @@
 
 |    | Tính năng            | Mô tả                                                                                   |
 | --- | -------------------- | --------------------------------------------------------------------------------------- |
-| 🔍  | Tự tìm bản mới nhất  | Quét repo, nhận các file `PlayerCoordinates-vX.Y.Z.lua` và chọn phiên bản cao nhất      |
+| 🔍  | Tự tìm bản mới nhất  | Quét repo, nhận diện các file `PlayerCoordinates-vX.Y.Z.lua` trong `Lua Script` và chọn phiên bản cao nhất      |
 | ⏱️ | Tự chạy sau 3 giây   | Thanh thời gian ở đáy thẻ đếm ngược, hết giờ tự tải và chạy bản đã chọn                 |
 | 🎚️ | Chọn phiên bản khác  | Bấm **Nâng cao**, chọn bản trong danh sách (bản đầu có nhãn **MỚI NHẤT**) rồi bấm **Chạy** |
 | 🛑  | Tắt script           | Trong mục **Nâng cao** có nút **Tắt script** để đóng thông báo, không chạy phiên bản nào |
